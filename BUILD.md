@@ -62,7 +62,7 @@ Complete guide to building SystemMonitor from source.
 ### 1. Clone Repository
 
 ```bash
-git clone <repository-url>
+git clone https://github.com/ersinkoc/SystemMonitor.git
 cd SystemMonitor
 ```
 

@@ -6,6 +6,13 @@
 
 Built with pure Swift & SwiftUI | Open Source | Production Ready
 
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
+[![Swift](https://img.shields.io/badge/Swift-5.9+-orange.svg)](https://swift.org)
+[![Platform](https://img.shields.io/badge/Platform-macOS%2014+-blue.svg)](https://www.apple.com/macos)
+[![GitHub](https://img.shields.io/badge/GitHub-ersinkoc-181717.svg?logo=github)](https://github.com/ersinkoc/SystemMonitor)
+
+**Created by [Ersin KOC](https://github.com/ersinkoc) | [@ersinkoc](https://x.com/ersinkoc)**
+
 [Features](#-features) • [Installation](#-installation) • [Build](#-building-from-source) • [Usage](#-usage) • [License](#-license)
 
 </div>
@@ -383,7 +390,7 @@ See [BUILD.md](BUILD.md) for comprehensive build instructions.
 
 ```bash
 # Clone repository
-git clone <repository-url>
+git clone https://github.com/ersinkoc/SystemMonitor.git
 cd SystemMonitor
 
 # Open in Xcode
@@ -404,9 +411,14 @@ swift build -c release
 
 MIT License - See [LICENSE](LICENSE) file for details.
 
+Copyright (c) 2026 [Ersin KOC](https://github.com/ersinkoc)
+
 ---
 
 ## 🙏 Credits
+
+**Created by:**
+- **Ersin KOC** - [@ersinkoc](https://x.com/ersinkoc) | [GitHub](https://github.com/ersinkoc)
 
 **Inspired by:**
 - [iStat Menus](https://bjango.com/mac/istatmenus/) - Industry standard
@@ -421,16 +433,21 @@ MIT License - See [LICENSE](LICENSE) file for details.
 
 ## 📞 Support
 
-- **Documentation**: See [BUILD.md](BUILD.md) and [CHANGELOG.md](CHANGELOG.md)
-- **Issues**: Check GitHub Issues
-- **Questions**: Open a Discussion
+- **Repository**: [github.com/ersinkoc/SystemMonitor](https://github.com/ersinkoc/SystemMonitor)
+- **Issues**: [Report a bug](https://github.com/ersinkoc/SystemMonitor/issues)
+- **Discussions**: [Ask a question](https://github.com/ersinkoc/SystemMonitor/discussions)
+- **Author**: [Ersin KOC](https://github.com/ersinkoc) | [@ersinkoc](https://x.com/ersinkoc)
 
 ---
 
 <div align="center">
 
-**Built with ❤️ using Swift, SwiftUI, and modern macOS APIs**
+**Built with ❤️ by [Ersin KOC](https://github.com/ersinkoc)**
+
+**using Swift, SwiftUI, and modern macOS APIs**
 
 ⭐ Star this repo if you find it useful!
+
+[🐦 Follow on X](https://x.com/ersinkoc) • [💻 GitHub](https://github.com/ersinkoc) • [🌐 Repository](https://github.com/ersinkoc/SystemMonitor)
 
 </div>
